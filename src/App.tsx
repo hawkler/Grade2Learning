@@ -152,7 +152,7 @@ const QUESTIONS_PER_ROUND = 9;
 const QUESTION_BANK_SIZE = MAX_ROUNDS * QUESTIONS_PER_ROUND;
 const QUESTION_BANK_EXTRA = 180;
 const QUESTION_BANK_TARGET = QUESTION_BANK_SIZE + QUESTION_BANK_EXTRA;
-const PARENT_PASSWORD = "850322";
+const PARENT_PASSWORD = "123654";
 const zeroRounds: Record<SubjectKey, number> = { chinese: 0, math: 0, english: 0, science: 0 };
 
 const sceneConfigs: Record<SubjectKey, SceneConfig> = {
