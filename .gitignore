@@ -7,3 +7,10 @@ output/
 tsconfig.tsbuildinfo
 *.local
 progress.md
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
